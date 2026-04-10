@@ -1,0 +1,372 @@
+.page {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 32px 0 80px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.backBtn {
+  color: #e85d04;
+  font-weight: 600;
+  font-size: 15px;
+  transition: opacity 0.2s;
+}
+
+.backBtn:hover {
+  opacity: 0.7;
+}
+
+.orderTypeBadge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.eta {
+  color: #e85d04;
+  font-size: 14px;
+}
+
+.pageTitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 32px;
+}
+
+.checkoutLayout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .checkoutLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formCard {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.formCardTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8e8f0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a4a6a;
+}
+
+.input {
+  padding: 12px 16px;
+  border: 1.5px solid #e8e8f0;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #1a1a2e;
+  transition: border-color 0.2s;
+  background: #f8f9fa;
+}
+
+.input:focus {
+  border-color: #e85d04;
+  background: white;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.checkboxLabel input {
+  width: 16px;
+  height: 16px;
+  accent-color: #e85d04;
+}
+
+.paymentMethods {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.paymentBtn {
+  flex: 1;
+  min-width: 140px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #f8f9fa;
+  color: #666;
+  border: 2px solid #e8e8f0;
+  transition: all 0.2s;
+}
+
+.paymentBtnActive {
+  background: #fff1e6;
+  color: #e85d04;
+  border-color: #e85d04;
+}
+
+.cardDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e8e8f0;
+}
+
+.cardRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cashNote {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f0fff4;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #bbf7d0;
+  font-size: 14px;
+  color: #166534;
+  margin-top: 16px;
+}
+
+.cashNote span {
+  font-size: 28px;
+}
+
+/* Summary Panel */
+.summaryPanel {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 100px;
+}
+
+.summaryTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8e8f0;
+}
+
+.summaryItems {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.summaryItemEmoji {
+  font-size: 28px;
+}
+
+.summaryItemInfo {
+  flex: 1;
+}
+
+.summaryItemName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.summaryItemQty {
+  font-size: 12px;
+  color: #999;
+}
+
+.summaryItemPrice {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e85d04;
+}
+
+.tipSection {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.tipTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.tipOptions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tipBtn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  background: white;
+  color: #666;
+  border: 1.5px solid #e8e8f0;
+  transition: all 0.2s;
+}
+
+.tipBtnActive {
+  background: #e85d04;
+  color: white;
+  border-color: #e85d04;
+}
+
+.pricingBreakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e8e8f0;
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+}
+
+.priceTotal {
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a2e;
+  padding-top: 12px;
+  border-top: 1px solid #e8e8f0;
+  margin-top: 4px;
+}
+
+.confirmBtn {
+  width: 100%;
+  background: #e85d04;
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.2s;
+  border: none;
+}
+
+.confirmBtn:hover {
+  background: #c44d03;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(232,93,4,0.4);
+}
+
+/* Success */
+.successPage {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  padding: 40px;
+}
+
+.successCard {
+  background: white;
+  border-radius: 24px;
+  padding: 60px 48px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  max-width: 480px;
+  width: 100%;
+}
+
+.successIcon {
+  font-size: 72px;
+  margin-bottom: 24px;
+}
+
+.successCard h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.successCard p {
+  color: #666;
+  font-size: 16px;
+}

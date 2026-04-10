@@ -1,0 +1,260 @@
+.section {
+  padding: 60px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.viewAll {
+  color: #e85d04;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.viewAll:hover {
+  color: #c44d00;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.cardImage {
+  position: relative;
+  height: 160px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.restaurantEmoji {
+  font-size: 64px;
+}
+
+.statusBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.openBadge {
+  background: #28a745;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.closedBadge {
+  background: #dc3545;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.deliveryTime {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.cardBody {
+  padding: 16px;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.restaurantName {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ratingNum {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1a1a2e;
+}
+
+.reviews {
+  font-size: 12px;
+  color: #999;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.cuisine {
+  color: #666;
+}
+
+.dot {
+  color: #ccc;
+}
+
+.priceRange {
+  color: #666;
+}
+
+.distance {
+  color: #666;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.tag {
+  background: #f8f9fa;
+  color: #495057;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 8px;
+}
+
+.orderBtn {
+  flex: 1;
+  background: #e85d04;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.orderBtn:hover {
+  background: #c44d00;
+}
+
+.reserveBtn {
+  flex: 1;
+  background: #f8f9fa;
+  color: #1a1a2e;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.reserveBtn:hover {
+  background: #e9ecef;
+}
+
+.spotlightSection {
+  margin-top: 20px;
+}
+
+.spotlightHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.spotlightGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.spotlightCard {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+  padding: 24px;
+  border-radius: 16px;
+  text-decoration: none;
+  display: block;
+  transition: transform 0.2s;
+}
+
+.spotlightCard:hover {
+  transform: translateY(-2px);
+}
+
+.spotlightEmoji {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.spotlightTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: white;
+}
+
+.spotlightDesc {
+  font-size: 13px;
+  color: #aaa;
+  margin: 0 0 8px 0;
+}
+
+.spotlightCount {
+  font-size: 12px;
+  color: #e85d04;
+  font-weight: 600;
+}
